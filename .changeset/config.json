@@ -1,0 +1,18 @@
+{
+	"$schema": "https://unpkg.com/@changesets/config@3.1.1/schema.json",
+	"access": "public",
+	"baseBranch": "main",
+	"changelog": [
+		"@savvy-web/silk/changelog",
+		{
+			"repo": "okfit-dev/plugins-demo"
+		}
+	],
+	"commit": false,
+	"ignore": [],
+	"privatePackages": {
+		"tag": true,
+		"version": true
+	},
+	"updateInternalDependencies": "patch"
+}

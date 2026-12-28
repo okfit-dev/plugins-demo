@@ -1,0 +1,48 @@
+import { describe, expect, it } from "vitest";
+import { install, okfit, project, validate } from "./okfit.js";
+
+const PAGE = `---
+type: Restaurant
+title: The Corner
+description: A small room with four tables.
+status: draft
+generated:
+  by: okfit/claude-code
+  at: 2026-12-28T00:00:00Z
+neighbourhood: anywhere
+price-range: free
+cuisine: grill
+---
+
+# The Corner
+
+## Description
+
+Four tables, one cook and a short list on the wall. It opens when the cook arrives and closes when the food is gone, which is often before nine.
+`;
+
+describe("the published package, installed", () => {
+	it("gives a project its profile by package name", () => {
+		const root = project({
+			"okfit.toml": '[bundle]\npath = "okf"\n\n[bundle.profile]\npackage = "@okfit/city-guides"\n',
+			"okf/index.md":
+				'---\nokf_version: "0.3"\n---\n\n# Restaurant\n\n* [The Corner](corner.md) - A small room with four tables.\n',
+			"okf/corner.md": PAGE,
+		});
+		install(root);
+		const { diagnostics } = validate(root);
+		expect(diagnostics.map(({ code, file }) => [code, file])).toEqual([["field-value-unknown", "corner.md"]]);
+		expect(diagnostics[0]?.message).toContain("free");
+	});
+
+	it("gives a project a guide to mount read-only", () => {
+		const root = project({
+			"okfit.toml":
+				'[bundles.port-ellery]\npath = "node_modules/@okfit/city-guides/guides/port-ellery"\naccess = "read"\n',
+		});
+		install(root);
+		expect(validate(root).diagnostics).toEqual([]);
+		const listed = okfit(root, "query", "list", "--type", "Hotel");
+		expect(listed.output).toContain("the-ropewalk");
+	});
+});

@@ -1,0 +1,3 @@
+[package.build]
+# The profile and the guides ship as they are, beside the one small module.
+copy = ["okfit-profile.toml", "guides"]

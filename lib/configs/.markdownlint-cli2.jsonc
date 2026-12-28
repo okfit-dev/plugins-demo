@@ -1,0 +1,33 @@
+{
+	"$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint-cli2/v0.22.0/schema/markdownlint-cli2-config-schema.json",
+	// The changesets only: okfit lints every other Markdown file (lib/lint-md.mjs, .config/okfit.toml). The rules come
+	// from the changeset package, are declared off here as `savvy changeset` expects, and are turned on by
+	// .changeset/.markdownlint.json. `savvy` and the editor look for this file at this path.
+	"config": {
+		"changeset-content-structure": false,
+		"changeset-dependency-table-format": false,
+		"changeset-heading-hierarchy": false,
+		"changeset-required-sections": false,
+		"changeset-uncategorized-content": false,
+		"default": false
+	},
+	"customRules": ["@savvy-web/silk/changesets/markdownlint"],
+	"gitignore": true,
+	"globs": [".changeset/*.md"],
+	// No glob above reaches these: `savvy init`, which the Silk update workflow runs, puts them back when they are gone.
+	"ignores": [
+		"**/.git",
+		"**/node_modules",
+		"**/.cache",
+		"**/coverage",
+		"**/.coverage",
+		"**/dist",
+		"**/CHANGELOG.md",
+		"**/.claude/plans",
+		"**/docs/superpowers",
+		"**/__test__/**/fixtures/**",
+		"**/__fixtures__/**",
+		"**/.repos"
+	],
+	"noBanner": true
+}

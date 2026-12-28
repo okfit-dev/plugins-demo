@@ -1,0 +1,50 @@
+{
+	"name": "@okfit/city-guides",
+	"version": "0.0.0",
+	"private": true,
+	"description": "Example city guides in the Open Knowledge Format, and the okfit profile they are written with.",
+	"keywords": ["okf", "open-knowledge-format", "okfit", "okfit-profile", "example"],
+	"homepage": "https://github.com/okfit-dev/plugins-demo/tree/main/packages/city-guides#readme",
+	"bugs": {
+		"url": "https://github.com/okfit-dev/plugins-demo/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/okfit-dev/plugins-demo.git",
+		"directory": "packages/city-guides"
+	},
+	"license": "MIT",
+	"author": {
+		"name": "C. Spencer Beggs",
+		"email": "spencer@beggs.codes",
+		"url": "https://spencerbeg.gs"
+	},
+	"sideEffects": false,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./guides/*": "./guides/*",
+		"./okfit-profile.toml": "./okfit-profile.toml",
+		"./package.json": "./package.json"
+	},
+	"scripts": {
+		"build": "effected package build",
+		"types:check": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/node": "catalog:effected",
+		"typescript": "catalog:effected"
+	},
+	"engines": {
+		"node": ">=24.11.0"
+	},
+	"publishConfig": {
+		"access": "public",
+		"targets": {
+			"npm": true
+		}
+	},
+	"okfit": {
+		"profile": "./okfit-profile.toml"
+	}
+}
