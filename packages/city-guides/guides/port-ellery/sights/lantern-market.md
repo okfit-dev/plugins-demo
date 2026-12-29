@@ -5,11 +5,14 @@ description: A night market of food and repair stalls that opens at dusk.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: lantern-quarter
 tags:
   - kid-friendly
   - step-free
+x-okfit-integrity:
+  generated:
+    body: ae104e556ed39396
 ---
 
 # Lantern Market

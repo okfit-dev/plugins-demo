@@ -5,13 +5,16 @@ description: A bakery and lunch room that grinds its own flour.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: mill-row
 price-range: budget
 cuisine: bakery
 tags:
   - kid-friendly
   - takeaway
+x-okfit-integrity:
+  generated:
+    body: ec11e9539998b596
 ---
 
 # Millstone Bakery

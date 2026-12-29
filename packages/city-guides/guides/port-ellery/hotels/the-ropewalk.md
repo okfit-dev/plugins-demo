@@ -5,9 +5,12 @@ description: A small hotel on the town wall with views over the docks.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: old-town
 price-range: moderate
+x-okfit-integrity:
+  generated:
+    body: e83827cc754ef3af
 ---
 
 # The Ropewalk

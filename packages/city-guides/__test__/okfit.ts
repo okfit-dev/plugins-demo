@@ -30,6 +30,8 @@ export const validate = (cwd: string): Report =>
 /** A new project with these files, removed when the test ends. */
 export const project = (files: Readonly<Record<string, string>>): string => {
 	const root = realpathSync(mkdtempSync(join(tmpdir(), "city-guides-")));
+	// okfit looks for a plugin's package up to the top of the git repository.
+	spawnSync("git", ["init", "-q"], { cwd: root });
 	onTestFinished(() => rmSync(root, { recursive: true, force: true }));
 	for (const [name, text] of Object.entries(files)) {
 		mkdirSync(dirname(join(root, name)), { recursive: true });
@@ -42,8 +44,8 @@ export const project = (files: Readonly<Record<string, string>>): string => {
 export const install = (root: string): void =>
 	cpSync(builtDir, join(root, "node_modules", "@okfit", "city-guides"), { recursive: true });
 
-/** This package's own profile and guides, in a project that may change them. */
+/** The guides in a project that may change them, with the package they name installed. */
 export const copyGuides = (root: string): void => {
-	for (const name of ["okfit-profile.toml", "guides"])
-		cpSync(join(packageDir, name), join(root, name), { recursive: true });
+	install(root);
+	cpSync(join(packageDir, "guides"), join(root, "guides"), { recursive: true });
 };

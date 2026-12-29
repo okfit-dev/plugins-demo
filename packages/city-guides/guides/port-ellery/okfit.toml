@@ -1,10 +1,11 @@
-# The guide to Port Ellery: its profile, and the neighbourhoods a page may name.
+# The guide to Port Ellery: its plugin and profile, and the neighbourhoods a page may name.
+
+[plugins.city-guides]
+package = "@okfit/city-guides"
 
 [bundle]
 path = "."
-
-[bundle.profile]
-path = "../../okfit-profile.toml"
+profile = "city-guides/city-guide"
 
 [actors]
 agent = "okfit/claude-code"

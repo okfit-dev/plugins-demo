@@ -2,8 +2,8 @@
 	"name": "@okfit/city-guides",
 	"version": "0.0.0",
 	"private": true,
-	"description": "Example city guides in the Open Knowledge Format, and the okfit profile they are written with.",
-	"keywords": ["okf", "open-knowledge-format", "okfit", "okfit-profile", "example"],
+	"description": "An okfit plugin for city guides, and two example guides written with it in the Open Knowledge Format.",
+	"keywords": ["okf", "open-knowledge-format", "okfit", "okfit-plugin", "example"],
 	"homepage": "https://github.com/okfit-dev/plugins-demo/tree/main/packages/city-guides#readme",
 	"bugs": {
 		"url": "https://github.com/okfit-dev/plugins-demo/issues"
@@ -24,7 +24,6 @@
 	"exports": {
 		".": "./src/index.ts",
 		"./guides/*": "./guides/*",
-		"./okfit-profile.toml": "./okfit-profile.toml",
 		"./package.json": "./package.json"
 	},
 	"scripts": {
@@ -32,6 +31,7 @@
 		"types:check": "tsc --noEmit"
 	},
 	"devDependencies": {
+		"@okfit/sdk": "catalog:okfit",
 		"@types/node": "catalog:effected",
 		"typescript": "catalog:effected"
 	},
@@ -43,8 +43,5 @@
 		"targets": {
 			"npm": true
 		}
-	},
-	"okfit": {
-		"profile": "./okfit-profile.toml"
 	}
 }

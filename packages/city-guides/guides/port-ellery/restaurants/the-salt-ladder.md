@@ -5,12 +5,15 @@ description: A seafood kitchen in a former rope store on the docks.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: harbourside
 price-range: moderate
 cuisine: seafood
 tags:
   - step-free
+x-okfit-integrity:
+  generated:
+    body: 9278e890c5a2b1a1
 ---
 
 # The Salt Ladder

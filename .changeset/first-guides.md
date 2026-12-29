@@ -4,7 +4,8 @@
 
 ## Features
 
-An okfit profile for city guides, and two example guides written with it.
+An okfit plugin for city guides, and two example guides written with it. It needs okfit 0.29.0 or newer.
 
-* The profile declares three types, `Restaurant`, `Sightseeing` and `Hotel`, with the fields and sections each must have. It is data only, so using it runs no code. Name it with `package = "@okfit/city-guides"` under `[bundle.profile]`.
+* The plugin defines three types, `Restaurant`, `Sightseeing` and `Hotel`, with the fields and sections each must have, and the profile `city-guide`. Declare the package under `[plugins.city-guides]`, and write `profile = "city-guides/city-guide"` under `[bundle]`.
+* The package has no dependencies, so `okfit plugins install` can download it.
 * The guides are to Port Ellery and Calder Falls, two invented cities. A project can mount either from `node_modules/@okfit/city-guides/guides/`.

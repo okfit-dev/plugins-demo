@@ -1,4 +1,4 @@
-# The two guides of this repository. Each has its own okfit.toml, which names the profile and the city's neighbourhoods.
+# The two guides of this repository. Each has its own okfit.toml, which names the plugin, its profile and the city's neighbourhoods.
 
 [bundles.port-ellery]
 path = "packages/city-guides/guides/port-ellery"

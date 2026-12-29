@@ -5,10 +5,13 @@ description: A dining room where every dish is cooked over a wood fire.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: station-side
 price-range: expensive
 cuisine: grill
+x-okfit-integrity:
+  generated:
+    body: 498bce4fd9149d5c
 ---
 
 # Ember and Ash

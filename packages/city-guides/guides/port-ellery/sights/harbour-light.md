@@ -5,10 +5,13 @@ description: A lighthouse at the end of the breakwater, open to climb.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: harbourside
 tags:
   - outdoor
+x-okfit-integrity:
+  generated:
+    body: 0eea96a97dc1363d
 ---
 
 # Harbour Light

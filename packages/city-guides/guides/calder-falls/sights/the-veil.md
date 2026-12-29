@@ -5,10 +5,13 @@ description: A path behind the main waterfall.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: upper-falls
 tags:
   - outdoor
+x-okfit-integrity:
+  generated:
+    body: 1268446d0e8cc5d8
 ---
 
 # The Veil

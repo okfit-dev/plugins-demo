@@ -5,11 +5,14 @@ description: A museum of the river and the mills, with a wheel you can start.
 status: stable
 generated:
   by: okfit/claude-code
-  at: 2026-12-28T18:34:00Z
+  at: 2026-12-28T19:46:26Z
 neighbourhood: mill-row
 tags:
   - kid-friendly
   - step-free
+x-okfit-integrity:
+  generated:
+    body: 00992044f46d4199
 ---
 
 # Wheelhouse Museum

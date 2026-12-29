@@ -1,3 +1,5 @@
 [package.build]
-# The profile and the guides ship as they are, beside the one small module.
-copy = ["okfit-profile.toml", "guides"]
+# The guides ship as they are, beside the plugin's module.
+copy = ["guides"]
+# okfit downloads only a package that needs no other, so the SDK is built into the one file.
+bundleNodeModules = true
