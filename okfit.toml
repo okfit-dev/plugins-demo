@@ -1,0 +1,24 @@
+# The two guides of this repository. Each has its own okfit.toml, which names the plugin, its profile and the city's neighbourhoods.
+
+[bundles.port-ellery]
+path = "packages/city-guides/guides/port-ellery"
+
+[bundles.calder-falls]
+path = "packages/city-guides/guides/calder-falls"
+
+[actors]
+agent = "okfit/claude-code"
+humans = ["human:spencer"]
+
+[markdown]
+files = ["**/*.md"]
+exclude = ["**/CHANGELOG.md"]
+
+[lint.markdown]
+default = "error"
+line_length = "off"
+required_headings = "off"
+proper_names = "off"
+
+[markdown.rules.table-column-style]
+style = "compact"

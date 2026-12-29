@@ -1,0 +1,36 @@
+# The guide to Port Ellery: its plugin and profile, and the neighbourhoods a page may name.
+
+[plugins.city-guides]
+package = "@okfit/city-guides"
+
+[bundle]
+path = "."
+profile = "city-guides/city-guide"
+
+[actors]
+agent = "okfit/claude-code"
+humans = ["human:spencer"]
+
+[types.Restaurant.fields.neighbourhood]
+description = "The part of Port Ellery it is in."
+
+[types.Restaurant.fields.neighbourhood.values]
+harbourside = "The working docks and the streets behind them."
+old-town = "The walled hill above the harbour."
+lantern-quarter = "The night market and the lanes around it."
+
+[types.Sightseeing.fields.neighbourhood]
+description = "The part of Port Ellery it is in."
+
+[types.Sightseeing.fields.neighbourhood.values]
+harbourside = "The working docks and the streets behind them."
+old-town = "The walled hill above the harbour."
+lantern-quarter = "The night market and the lanes around it."
+
+[types.Hotel.fields.neighbourhood]
+description = "The part of Port Ellery it is in."
+
+[types.Hotel.fields.neighbourhood.values]
+harbourside = "The working docks and the streets behind them."
+old-town = "The walled hill above the harbour."
+lantern-quarter = "The night market and the lanes around it."

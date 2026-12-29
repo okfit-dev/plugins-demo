@@ -1,0 +1,36 @@
+# The guide to Calder Falls: its plugin and profile, and the neighbourhoods a page may name.
+
+[plugins.city-guides]
+package = "@okfit/city-guides"
+
+[bundle]
+path = "."
+profile = "city-guides/city-guide"
+
+[actors]
+agent = "okfit/claude-code"
+humans = ["human:spencer"]
+
+[types.Restaurant.fields.neighbourhood]
+description = "The part of Calder Falls it is in."
+
+[types.Restaurant.fields.neighbourhood.values]
+mill-row = "The old mills along the lower river."
+upper-falls = "The cliffs and paths at the top of the falls."
+station-side = "The streets around the railway station."
+
+[types.Sightseeing.fields.neighbourhood]
+description = "The part of Calder Falls it is in."
+
+[types.Sightseeing.fields.neighbourhood.values]
+mill-row = "The old mills along the lower river."
+upper-falls = "The cliffs and paths at the top of the falls."
+station-side = "The streets around the railway station."
+
+[types.Hotel.fields.neighbourhood]
+description = "The part of Calder Falls it is in."
+
+[types.Hotel.fields.neighbourhood.values]
+mill-row = "The old mills along the lower river."
+upper-falls = "The cliffs and paths at the top of the falls."
+station-side = "The streets around the railway station."
