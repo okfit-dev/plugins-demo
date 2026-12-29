@@ -1,0 +1,12 @@
+{
+	"enableAllProjectMcpServers": true,
+	"enabledPlugins": {
+		"effected@spencerbeggs": true,
+		"okfit@spencerbeggs": true,
+		"silk@savvy-web-systems": true,
+		"vitest-agent@spencerbeggs": true
+	},
+	"permissions": {
+		"allow": ["Edit(./**)"]
+	}
+}
