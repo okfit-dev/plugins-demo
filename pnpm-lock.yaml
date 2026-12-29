@@ -12,11 +12,11 @@ importers:
         specifier: 0.1.17
         version: 0.1.17
       '@savvy-web/pnpm-plugin-silk':
-        specifier: 6.2.0
-        version: 6.2.0
+        specifier: 6.4.0
+        version: 6.4.0
       '@vitest-agent/pnpm-plugin-vitest-agent':
-        specifier: 1.1.3
-        version: 1.1.3
+        specifier: 1.1.4
+        version: 1.1.4
     packageManagerDependencies:
       pnpm:
         specifier: 12.30.1
@@ -118,11 +118,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@savvy-web/pnpm-plugin-silk@6.2.0':
-    resolution: {integrity: sha512-KcRtFC4A4x7asY9gxemQ53dcLblnvRzDq6btbrwvfe84zkbcwCF6uLE0bxJuIsTpj9/TYTnPDE9BMDfJ9I/eOA==}
+  '@savvy-web/pnpm-plugin-silk@6.4.0':
+    resolution: {integrity: sha512-i7w923F5SLwGeQXbQZoRvJd0Vz6sHmp7tUx9/xM5D+i356HF0+Lu0X+j9gxGcRHCwCwFWflAI07o+9mASwYmTg==}
 
-  '@vitest-agent/pnpm-plugin-vitest-agent@1.1.3':
-    resolution: {integrity: sha512-RXqTPnnmNXHYqkC7SHEykpuJmgFvMLAadk5Su3/UytesPJ5gGJ2L/f2btQqHLk8EMR7QPgaYtvksLHd7ZDtd6A==}
+  '@vitest-agent/pnpm-plugin-vitest-agent@1.1.4':
+    resolution: {integrity: sha512-wI37cXUPraLsj5oJ64m6bgZw7zpe6o+9UO9PqzYlKyW2zMhousHIPZLAcgHBNaT71qlr+YRy5UXinIc82F+1mg==}
 
   pnpm@12.30.1:
     resolution: {integrity: sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==}
@@ -183,9 +183,9 @@ snapshots:
   '@pnpm/exe.win32-x64@12.30.1':
     optional: true
 
-  '@savvy-web/pnpm-plugin-silk@6.2.0': {}
+  '@savvy-web/pnpm-plugin-silk@6.4.0': {}
 
-  '@vitest-agent/pnpm-plugin-vitest-agent@1.1.3': {}
+  '@vitest-agent/pnpm-plugin-vitest-agent@1.1.4': {}
 
   pnpm@12.30.1:
     optionalDependencies:
@@ -233,7 +233,7 @@ catalogs:
       version: 0.1.0
   silk:
     '@savvy-web/silk':
-      specifier: ^6.2.0
+      specifier: ^6.4.0
       version: 6.4.0
   vitest:
     vitest:
@@ -241,7 +241,7 @@ catalogs:
       version: 5.1.2
   vitest-agent:
     '@vitest-agent/plugin':
-      specifier: ^7.0.14
+      specifier: ^7.0.15
       version: 7.0.15
 
 overrides:
@@ -278,7 +278,7 @@ overrides:
   '@effected/*>@effect/vitest:prod': 4.2.2
   '@effected/*>effect:prod': 4.2.2
 
-pnpmfileChecksum: sha256-pNnJQyFeQw2EYkGllteTPwABRm7KwEN6f8BZJxIZuSw=
+pnpmfileChecksum: sha256-bFujezt4XDF5SZyfHFzrXJFQ57HE2TZc6bAaTGxngY8=
 
 importers:
 
