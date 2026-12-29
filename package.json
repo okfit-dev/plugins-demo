@@ -36,7 +36,7 @@
 	},
 	"devDependencies": {
 		"@effected/plugin": "catalog:effected",
-		"@okfit/city-guides": "link:packages/city-guides/dist/prod/npm/pkg",
+		"@okfit/city-guides": "workspace:*",
 		"@okfit/plugin": "catalog:okfit",
 		"@savvy-web/silk": "catalog:silk",
 		"@types/node": "catalog:effected",
